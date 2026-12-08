@@ -38,12 +38,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0643-maximum-average-subarray-i) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0169-majority-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Binary Search
@@ -68,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->

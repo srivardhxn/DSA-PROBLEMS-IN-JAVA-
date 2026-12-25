@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0209-minimum-size-subarray-sum) |
 | [0455-assign-cookies](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0455-assign-cookies) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0209-minimum-size-subarray-sum](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0209-minimum-size-subarray-sum) |
 ## Prefix Sum
 |  |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0169-majority-element) |
 ## Counting
 |  |

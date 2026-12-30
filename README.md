@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0169-majority-element](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0455-assign-cookies) |
 | [0643-maximum-average-subarray-i](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0643-maximum-average-subarray-i) |
 | [0860-lemonade-change](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0860-lemonade-change) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
@@ -50,12 +52,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0268-missing-number) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Binary Search
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0209-minimum-size-subarray-sum](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0268-missing-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -122,4 +126,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0543-diameter-of-binary-tree) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->

@@ -1,21 +1,16 @@
 class Solution { 
     public int majorityElement(int[] nums) {
-        int candidate = 0;
-        int count = 0;
-        
-        // Step 1: Find the majority candidate
-        for (int num : nums) {
-            if (count == 0) {
-                candidate = num;
-            }
-            
-            if (num == candidate) {
-                count++;
-            } else {
-                count--;
+        HashMap<Integer, Integer> map = new HashMap<>();
+        int maxcount = nums.length / 2;
+        for(int num : nums){
+            int count = map.getOrDefault(num,0)+1;
+            map.put(num,count);
+
+
+            if(count>maxcount){
+                return num;
             }
         }
-        
-        return candidate;
-    } 
+        return -1;
+    }
 }

@@ -6,8 +6,6 @@ class Solution {
 
         for (int i = 1; i < nums.length; i++) {
             int curr = nums[i];
-
-            // If curr is negative, swap before multiplying so max/min stay aligned
             if (curr < 0) {
                 int temp = maxEnding;
                 maxEnding = minEnding;

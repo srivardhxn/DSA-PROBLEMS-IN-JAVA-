@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0152-maximum-product-subarray](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0268-missing-number) |
@@ -140,4 +141,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/srivardhxn/DSA-PROBLEMS-IN-JAVA-/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
